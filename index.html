@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelNike Run Festival — Jakarta's premier marathon & 10K run festival. A collaboration between Traveloka and Nike. November 22, 2025.">
+  <title>TravelNike Run Festival 2025 — Jakarta Marathon & 10K</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
+  <style>
+    :root {
+      --brand-color: #1BA0E2;
+    }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600&h=900&fit=crop');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero__collab, .hero__geo, .hero__visual, .hero__scroll {
+      display: none !important;
+    }
+    .hero__brand-logo {
+      width: 150px;
+      height: 60px;
+      object-fit: contain;
+    }
+    .hero__content {
+      padding-top: 100px; /* offset for nav, etc. */
+      padding-bottom: 100px;
+    }
+    .nav__register {
+      background-color: var(--brand-color);
+      color: white;
+    }
+    .nav__inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav__links {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .nav__link.active {
+      color: var(--brand-color);
+      border-bottom-color: var(--brand-color);
+    }
+    .btn--primary {
+      background-color: var(--brand-color);
+      color: white;
+      border-color: var(--brand-color);
+    }
+    .hero__meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .tag--brand {
+      background-color: var(--brand-color) !important;
+      color: white !important;
+    }
+    .section-header .label {
+      color: var(--brand-color) !important;
+    }
+    .category-card .category-card__price {
+      color: var(--brand-color) !important;
+    }
+    .highlight-block__title {
+      color: var(--brand-color) !important;
+    }
+    .highlight-block__num {
+      border-color: var(--brand-color) !important;
+      color: var(--brand-color) !important;
+    }
+    .news-card__link {
+      color: var(--brand-color) !important;
+    }
+    .cta-banner {
+      background-color: var(--brand-color) !important;
+    }
+    .footer__links a:hover {
+      color: var(--brand-color) !important;
+    }
+    .footer__social-link:hover {
+      color: var(--brand-color) !important;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-dot" style="background-color: var(--brand-color);"></span>
+        TravelNike Run
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="pages/about.html" class="nav__link">About</a></li>
+        <li><a href="pages/event.html" class="nav__link">Event</a></li>
+      </ul>
+      <a href="pages/event.html#register" class="btn btn--primary nav__register">Register Now</a>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="index.html" class="mobile-menu__link">Home</a>
+    <a href="pages/about.html" class="mobile-menu__link">About</a>
+    <a href="pages/event.html" class="mobile-menu__link">Event</a>
+    <div class="mobile-menu__cta">
+      <a href="pages/event.html#register" class="btn btn--primary">Register Now</a>
+      <a href="pages/event.html" class="btn btn--outline">View Details</a>
+    </div>
+  </div>
+
+  <main style="display:flex; flex-direction:column; align-items:center;">
+
+    <section class="hero" aria-labelledby="hero-heading" style="width:100%;">
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container" style="display: flex; justify-content: center; text-align: center; position: relative; z-index: 2;">
+        <div class="hero__content" style="width: 100%; max-width: 800px; display: flex; flex-direction: column; align-items: center;">
+          <div class="hero__logos" style="display: flex; align-items: center; justify-content: center; gap: 32px; margin-bottom: 32px; position: relative; z-index: 2;">
+            <img src="https://via.placeholder.com/150x60.png?text=TRAVELOKA" alt="Traveloka Logo" class="hero__brand-logo">
+            <span class="hero__logos-x" style="font-size: 32px; color: white; opacity: 0.5;">×</span>
+            <img src="https://via.placeholder.com/150x60.png?text=NIKE" alt="Nike Logo" class="hero__brand-logo">
+          </div>
+
+          <p class="hero__eyebrow reveal" data-delay="80" style="text-align: center; margin-bottom: 24px;">Jakarta · November 22, 2025</p>
+
+          <h1 id="hero-heading" class="heading-display heading-xl hero__title reveal" data-delay="160" style="margin-bottom: 40px; line-height: 1.1; text-align: center;">
+            Life Your Way.<br>
+            <span class="hero__title--accent" style="color:#1BA0E2;">Just Do It.</span>
+          </h1>
+
+          <div class="hero__meta reveal" data-delay="240" style="text-align: center; margin-bottom: 32px;">
+            <span class="hero__meta-item">City Square, Jakarta Selatan</span>
+            <span class="hero__meta-item">42K Full Marathon · 21K Half · 10K Fun Run</span>
+          </div>
+
+          <div class="hero__countdown reveal" data-delay="320" style="margin-bottom: 40px;">
+            <p class="hero__countdown-label" style="text-align: center; opacity: 0.8; color: white;">Race starts in</p>
+            <div class="countdown" style="display: flex; justify-content: center;">
+              <div class="countdown__unit">
+                <span class="countdown__num" data-countdown="days">00</span>
+                <span class="countdown__label">Days</span>
+              </div>
+              <span class="countdown__sep">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" data-countdown="hours">00</span>
+                <span class="countdown__label">Hrs</span>
+              </div>
+              <span class="countdown__sep">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" data-countdown="minutes">00</span>
+                <span class="countdown__label">Min</span>
+              </div>
+              <span class="countdown__sep">:</span>
+              <div class="countdown__unit">
+                <span class="countdown__num" data-countdown="seconds">00</span>
+                <span class="countdown__label">Sec</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__actions reveal" data-delay="400" style="display: flex; gap: 16px; justify-content: center;">
+            <a href="pages/event.html#register" class="btn btn--primary">
+              Register Now
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="pages/event.html" class="btn btn--outline" style="color: white; border-color: rgba(255, 255, 255, 0.4);">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="about-strip" aria-hidden="true" style="width:100%;">
+      <div class="about-strip__ticker">
+        <span class="about-strip__item">Jakarta Marathon 2025 <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">42K · 21K · 10K <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">November 22 <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">City Square Jakarta <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">Traveloka × Nike <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">Register Now <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">Jakarta Marathon 2025 <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">42K · 21K · 10K <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">November 22 <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">City Square Jakarta <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">Traveloka × Nike <span class="about-strip__item-sep"></span></span>
+        <span class="about-strip__item">Register Now <span class="about-strip__item-sep"></span></span>
+      </div>
+    </div>
+
+    <section class="section about" id="about" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="about__grid">
+          <div>
+            <p class="label about__label reveal">About the event</p>
+            <h2 class="heading-display heading-md reveal" data-delay="80">
+              More Than<br>a Race
+            </h2>
+            <p class="about__text reveal" data-delay="160">
+              TravelNike Run Festival is Jakarta's most anticipated running event — a collaboration between Traveloka's spirit of exploration and Nike's relentless pursuit of athletic excellence.
+            </p>
+            <p class="about__text reveal" data-delay="220">
+              Whether you're chasing a personal best or crossing your first finish line, this event is built for every runner who dares to push further.
+            </p>
+            <div class="about__cta reveal" data-delay="280">
+              <a href="pages/about.html" class="btn btn--dark">
+                Our Story
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="about__stats reveal" data-delay="160">
+            <div class="about__stat">
+              <div class="stat-block">
+                <div class="stat-block__num">15<span>K+</span></div>
+                <p class="stat-block__label">Registered Runners</p>
+              </div>
+            </div>
+            <div class="about__stat about__stat--accent tag--brand" style="color: white !important;">
+              <div class="stat-block">
+                <div class="stat-block__num">42<span>K</span></div>
+                <p class="stat-block__label">Full Marathon</p>
+              </div>
+            </div>
+            <div class="about__stat about__stat--dark">
+              <div class="stat-block">
+                <div class="stat-block__num">3<span>rd</span></div>
+                <p class="stat-block__label">Annual Edition</p>
+              </div>
+            </div>
+            <div class="about__stat">
+              <div class="stat-block">
+                <div class="stat-block__num">25<span>+</span></div>
+                <p class="stat-block__label">Countries Represented</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="categories" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="section-header reveal">
+          <p class="label tag--brand" style="display:inline-block; padding: 4px 12px; border-radius:4px; color:white; background:#1BA0E2;">Choose Your Challenge</p>
+          <h2 class="heading-display heading-md" style="margin-top:12px">Race<br>Categories</h2>
+        </div>
+
+        <div class="categories__grid">
+          <div class="category-card category-card--featured reveal">
+            <div style="height:320px;background:var(--black);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
+              <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&h=320&fit=crop" alt="Full Marathon" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;">
+              <div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(26,26,26,0.5) 0%,rgba(10,10,10,0.5) 100%);z-index:2;"></div>
+              <div style="position:relative;z-index:3;padding:32px;">
+                <span class="tag tag--brand" style="color:white;">Most Popular</span>
+              </div>
+            </div>
+            <div class="category-card__body">
+              <div class="category-card__km" style="color:var(--black)">42</div>
+              <p class="category-card__type">Full Marathon</p>
+              <div class="category-card__price">IDR 750.000</div>
+              <ul class="category-card__features">
+                <li class="category-card__feature">ABWA Certified Course</li>
+                <li class="category-card__feature">Finisher Medal + Jersey</li>
+                <li class="category-card__feature">Timing Chip Included</li>
+                <li class="category-card__feature">Post-race Refreshment Pack</li>
+                <li></li>
+                <li></li>
+              </ul>
+              <a href="pages/event.html#register" class="btn btn--primary" style="margin-top:24px;width:100%;justify-content:center;">
+                Register
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="category-card reveal" data-delay="80">
+            <div style="height:320px;background:var(--gray-100);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=320&fit=crop" alt="Half Marathon" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;">
+              <div style="position:absolute;inset:0;background:rgba(255,255,255,0.1);z-index:2;"></div>
+              <span class="tag tag--teal" style="position:relative;z-index:3;">Great Start</span>
+            </div>
+            <div class="category-card__body">
+              <div class="category-card__km">21</div>
+              <p class="category-card__type">Half Marathon</p>
+              <div class="category-card__price">IDR 450.000</div>
+              <ul class="category-card__features">
+                <li class="category-card__feature">Scenic City Route</li>
+                <li class="category-card__feature">Finisher Medal + Jersey</li>
+                <li class="category-card__feature">Timing Chip Included</li>
+              </ul>
+              <a href="pages/event.html#register" class="btn btn--dark" style="margin-top:24px;width:100%;justify-content:center;">Register</a>
+            </div>
+          </div>
+
+          <div class="category-card reveal" data-delay="160">
+            <div style="height:320px;background:#1BA0E2;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=320&fit=crop" alt="Festival Run" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;">
+              <div style="position:absolute;inset:0;background:rgba(27,160,226,0.2);z-index:2;"></div>
+              <span class="tag" style="background:var(--white);color:var(--black);position:relative;z-index:3;">Fun Run</span>
+            </div>
+            <div class="category-card__body">
+              <div class="category-card__km">10</div>
+              <p class="category-card__type">Festival Run</p>
+              <div class="category-card__price">IDR 250.000</div>
+              <ul class="category-card__features">
+                <li class="category-card__feature">Open for All Ages</li>
+                <li class="category-card__feature">Finisher Medal + T-Shirt</li>
+                <li class="category-card__feature">Festival Zone Access</li>
+              </ul>
+              <a href="pages/event.html#register" class="btn btn--primary" style="margin-top:24px;width:100%;justify-content:center;">Register</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section route" id="route" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="route__inner">
+          <div>
+            <p class="label route__label">Course Map</p>
+            <h2 class="heading-display heading-md route__title reveal" data-delay="80">
+              World-Class<br>City Route
+            </h2>
+            <div class="route__features">
+              <div class="route__feature reveal" data-delay="120">
+                <span class="route__feature-num">01</span>
+                <div>
+                  <p class="route__feature-title">Start Line — City Square</p>
+                  <p class="route__feature-desc">All categories depart from City Square, Jakarta Selatan. Staggered starts for smooth flow.</p>
+                </div>
+              </div>
+              <div class="route__feature reveal" data-delay="180">
+                <span class="route__feature-num">02</span>
+                <div>
+                  <p class="route__feature-title">Iconic Landmarks</p>
+                  <p class="route__feature-desc">Route passes Monas, Sudirman CBD, and riverside parks for a true Jakarta experience.</p>
+                </div>
+              </div>
+              <div class="route__feature reveal" data-delay="240">
+                <span class="route__feature-num">03</span>
+                <div>
+                  <p class="route__feature-title">Aid & Hydration Stations</p>
+                  <p class="route__feature-desc">21 aid stations every 2.5 km. Electrolyte drinks, water, and medical support throughout.</p>
+                </div>
+              </div>
+              <div class="route__feature reveal" data-delay="300">
+                <span class="route__feature-num">04</span>
+                <div>
+                  <p class="route__feature-title">Finish Line Festival</p>
+                  <p class="route__feature-desc">Celebrate at the finish with live music, food stalls, sponsor activations, and medal ceremony.</p>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:40px;" class="reveal" data-delay="360">
+              <a href="pages/event.html#route" class="btn btn--primary">Full Route Map</a>
+            </div>
+          </div>
+
+          <!-- <div class="route__map reveal" data-delay="200">
+            <div class="route__map-visual">
+              <span class="route__map-label">Course Overview</span>
+              <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:80%;opacity:0.7;">
+                <rect x="40" y="40" width="320" height="320" rx="4" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                <line x1="40" y1="120" x2="360" y2="120" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <line x1="40" y1="200" x2="360" y2="200" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <line x1="40" y1="280" x2="360" y2="280" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <line x1="120" y1="40" x2="120" y2="360" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <line x1="200" y1="40" x2="200" y2="360" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <line x1="280" y1="40" x2="280" y2="360" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                <path d="M200 340 L80 340 L80 260 L160 260 L160 180 L80 180 L80 80 L280 80 L280 160 L340 160 L340 280 L200 280 L200 340Z"
+                  stroke="#1BA0E2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="8 4"/>
+                <circle cx="200" cy="340" r="10" fill="#1BA0E2"/>
+                <circle cx="200" cy="340" r="5" fill="white"/>
+                <circle cx="80" cy="260" r="5" fill="rgba(76,218,202,0.8)"/>
+                <circle cx="160" cy="180" r="5" fill="rgba(76,218,202,0.8)"/>
+                <circle cx="280" cy="160" r="5" fill="rgba(76,218,202,0.8)"/>
+                <circle cx="340" cy="280" r="5" fill="rgba(76,218,202,0.8)"/>
+                <text x="200" y="358" font-family="Barlow Condensed" font-weight="700" font-size="8" fill="white" text-anchor="middle" letter-spacing="2">START / FINISH</text>
+                <text x="280" y="70" font-family="Barlow Condensed" font-weight="700" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle" letter-spacing="1">MONAS</text>
+                <text x="330" y="295" font-family="Barlow Condensed" font-weight="700" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle" letter-spacing="1">SUDIRMAN</text>
+              </svg>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlights" id="highlights" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="section-header">
+          <p class="label reveal" style="color:#1BA0E2">Why Join Us</p>
+          <h2 class="heading-display heading-md reveal" data-delay="80" style="margin-top:12px">Event<br>Highlights</h2>
+          <p class="highlights__intro reveal" data-delay="160">An experience built for runners, by runners. We obsess over every detail so you can focus on your race.</p>
+        </div>
+
+        <div class="highlights__grid">
+          <div class="highlight-block reveal" data-delay="0">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">01</span>
+            <div class="highlight-block__icon" aria-hidden="true">🏅</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Premium Medal & Kit</h3>
+            <p class="highlight-block__desc">Exclusive Nike co-branded finisher medal, technical running jersey, and race-day bag. Designed to be worn long after the finish line.</p>
+          </div>
+          <div class="highlight-block reveal" data-delay="80">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">02</span>
+            <div class="highlight-block__icon" aria-hidden="true">🎵</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Festival Atmosphere</h3>
+            <p class="highlight-block__desc">Live music stages, street food vendors, photo zones, and entertainment throughout the course. A celebration, not just a race.</p>
+          </div>
+          <div class="highlight-block reveal" data-delay="160">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">03</span>
+            <div class="highlight-block__icon" aria-hidden="true">✈️</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Travel Perks</h3>
+            <p class="highlight-block__desc">Traveloka exclusive hotel packages, flight deals, and runner transport bundles. Your entire race weekend, handled.</p>
+          </div>
+          <div class="highlight-block reveal" data-delay="240">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">04</span>
+            <div class="highlight-block__icon" aria-hidden="true">📊</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Live Tracking</h3>
+            <p class="highlight-block__desc">Real-time GPS tracking for every runner. Family and friends follow your progress live on the event app and web tracker.</p>
+          </div>
+          <div class="highlight-block reveal" data-delay="320">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">05</span>
+            <div class="highlight-block__icon" aria-hidden="true">🏥</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Medical Support</h3>
+            <p class="highlight-block__desc">12 medical stations, certified paramedics, and ambulances on standby throughout the course. Your safety is non-negotiable.</p>
+          </div>
+          <div class="highlight-block reveal" data-delay="400">
+            <span class="highlight-block__num" aria-hidden="true" style="border-color:#1BA0E2;color:#1BA0E2">06</span>
+            <div class="highlight-block__icon" aria-hidden="true">🌆</div>
+            <h3 class="highlight-block__title" style="color:#1BA0E2">Iconic Route</h3>
+            <p class="highlight-block__desc">Run through the heart of Jakarta. Wide, closed roads past landmark buildings and public spaces you'll never experience any other way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--sm sponsors" id="sponsors" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="section-header reveal">
+          <p class="label" style="color:var(--gray-400)">Our Partners & Sponsors</p>
+        </div>
+
+        <div class="sponsors__tier">
+          <p class="sponsors__tier-label">Title Sponsors</p>
+          <div class="sponsors__logos">
+            <span class="sponsors__logo-text sponsors__logo-text--title">Traveloka</span>
+            <span class="sponsors__logo-text sponsors__logo-text--title" style="font-style:italic;">Nike</span>
+          </div>
+        </div>
+
+        <div class="sponsors__tier">
+          <p class="sponsors__tier-label">Gold Sponsors</p>
+          <div class="sponsors__logos">
+            <span class="sponsors__logo-text">BCA</span>
+            <span class="sponsors__logo-text">Garmin</span>
+            <span class="sponsors__logo-text">Pocari Sweat</span>
+            <span class="sponsors__logo-text">Gojek</span>
+          </div>
+        </div>
+
+        <div class="sponsors__tier">
+          <p class="sponsors__tier-label">Supporting Partners</p>
+          <div class="sponsors__logos">
+            <span class="sponsors__logo-text sponsors__logo-text--sm">Aqua</span>
+            <span class="sponsors__logo-text sponsors__logo-text--sm">XL Axiata</span>
+            <span class="sponsors__logo-text sponsors__logo-text--sm">Bank Mandiri</span>
+            <span class="sponsors__logo-text sponsors__logo-text--sm">Tokopedia</span>
+            <span class="sponsors__logo-text sponsors__logo-text--sm">Grab</span>
+            <span class="sponsors__logo-text sponsors__logo-text--sm">Pertamina</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section news" id="news" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="section-header" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+          <div class="reveal">
+            <p class="label" style="color:#1BA0E2">Latest Updates</p>
+            <h2 class="heading-display heading-sm" style="margin-top:12px">News &<br>Updates</h2>
+          </div>
+          <a href="#" class="btn btn--outline" style="color:var(--black);border-color:var(--black)" class="reveal">View All</a>
+        </div>
+
+        <div class="news__grid">
+          <article class="news-card reveal" data-delay="0">
+            <div class="news-card__img-wrap">
+              <div class="news-card__img" style="background:var(--black);height:220px;display:flex;align-items:center;justify-content:center;">
+                <span style="font-family:var(--font-display);font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.2);">Runner Announcement</span>
+              </div>
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__date">October 12, 2025</span>
+              <h3 class="news-card__title">Wave Assignments & Bib Collection Schedule Released</h3>
+              <p class="news-card__excerpt">Wave assignments for all 15,000+ registered participants are now live in the runner portal. Check your wave, collect timing bib, and review start protocols.</p>
+              <a href="#" class="news-card__link" style="color:#1BA0E2">
+                Read More
+                <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="news-card reveal" data-delay="100">
+            <div class="news-card__img-wrap">
+              <div class="news-card__img" style="background:#1BA0E2;height:220px;display:flex;align-items:center;justify-content:center;">
+                <span style="font-family:var(--font-display);font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);">Nike Collab</span>
+              </div>
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__date">September 28, 2025</span>
+              <h3 class="news-card__title">Exclusive Nike Race Kit Design Revealed</h3>
+              <p class="news-card__excerpt">Nike unveils the official 2025 TravelNike finisher medal design and co-branded technical jersey. Limited-edition colorway exclusive to registered runners.</p>
+              <a href="#" class="news-card__link" style="color:#1BA0E2">
+                Read More
+                <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="news-card reveal" data-delay="200">
+            <div class="news-card__img-wrap">
+              <div class="news-card__img" style="background:var(--teal);height:220px;display:flex;align-items:center;justify-content:center;">
+                <span style="font-family:var(--font-display);font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(0,0,0,0.3);">Route Update</span>
+              </div>
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__date">September 15, 2025</span>
+              <h3 class="news-card__title">Full Marathon Route Officially Certified by ABWA</h3>
+              <p class="news-card__excerpt">Great news for competitive runners — the 42K full marathon route has received official ABWA certification, making results eligible for world ranking submissions.</p>
+              <a href="#" class="news-card__link" style="color:#1BA0E2">
+                Read More
+                <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" style="width:100%; display:flex; flex-direction:column; align-items:center; background-color:#1BA0E2;">
+      <div class="cta-banner__accent" aria-hidden="true" style="background-color:#1BA0E2;"></div>
+      <div class="container" style="width:100%; max-width: 1200px; text-align: center; display:flex; flex-direction:column; align-items:center;">
+        <div class="cta-banner__content" style="text-align: center;">
+          <div class="cta-banner__text">
+            <p class="label cta-banner__label reveal" style="background: rgba(255,255,255,0.1); color:white; display:inline-block; padding: 4px 12px; border-radius:4px; margin-bottom: 12px;">Limited Slots Available</p>
+            <h2 class="heading-display heading-md cta-banner__title reveal" data-delay="80" style="margin-bottom: 24px;">
+              Secure Your<br>Spot Today
+            </h2>
+            <p class="cta-banner__sub reveal" data-delay="160" style="margin-bottom: 40px; color:white;">
+              Over 80% of slots have been claimed. Register before November 1 and save on early-bird pricing. Don't miss your chance to run Jakarta.
+            </p>
+          </div>
+          <div class="cta-banner__actions reveal" data-delay="240" style="display:flex; gap:16px; justify-content:center;">
+            <a href="pages/event.html#register" class="btn btn--primary" style="background-color: white; color:#1BA0E2; border-color:white;">
+              Register Now
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="pages/event.html" class="btn btn--outline" style="color:white; border-color:rgba(255,255,255,0.4)">Event Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" style="width:100%;">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">TravelNike <span>Run</span></p>
+          <p class="footer__desc">Jakarta's premier marathon festival — where Traveloka's passion for exploration meets Nike's pursuit of athletic excellence.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">&#9670;</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">&#9671;</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">&#9632;</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">&#9654;</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Home</a></li>
+            <li><a href="pages/about.html" class="footer__link">About</a></li>
+            <li><a href="pages/event.html" class="footer__link">Event Details</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Event</p>
+          <ul class="footer__links">
+            <li><a href="pages/event.html" class="footer__link">Full Marathon 42K</a></li>
+            <li><a href="pages/event.html" class="footer__link">Half Marathon 21K</a></li>
+            <li><a href="pages/event.html" class="footer__link">Festival Run 10K</a></li>
+            <li><a href="pages/event.html#route" class="footer__link">Route Map</a></li>
+            <li><a href="pages/event.html#schedule" class="footer__link">Schedule</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Info</p>
+          <ul class="footer__links">
+            <li><a href="pages/event.html#pricing" class="footer__link">Pricing & Slots</a></li>
+            <li><a href="#" class="footer__link">Volunteer</a></li>
+            <li><a href="#sponsors" class="footer__link">Sponsorship</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 TravelNike Run Festival. All rights reserved.</p>
+        <div class="footer__collab">
+          <span>A collaboration by</span>
+          <strong style="color:rgba(255,255,255,0.6)">Traveloka</strong>
+          <span>×</span>
+          <strong style="color:rgba(255,255,255,0.6)">Nike</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
